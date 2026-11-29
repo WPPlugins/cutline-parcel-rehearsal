@@ -1,0 +1,9 @@
+#parcel-rehearsal {max-width: 75rem}
+#parcel-rehearsal > p, #parcel-rehearsal .pr-work > p {max-width: 72ch}
+#pr-baskets fieldset, #pr-results section {background: #fff; border: 1px solid #c3c4c7; padding: 12px 16px; margin: 8px 0 16px}
+#pr-baskets legend {font-weight: 600; padding: 0 4px}
+#pr-baskets label {display: inline-block; margin: 2px 10px 5px 0}
+#pr-baskets input {max-width: 100%}
+#pr-results h3 {margin: 3px 0 10px}
+#pr-results p {white-space: pre-line; overflow-wrap: anywhere}
+#pr-state {font-weight: 600}
